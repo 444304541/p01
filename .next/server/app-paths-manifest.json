@@ -1,0 +1,6 @@
+{
+  "/not-found": "app/not-found.js",
+  "/image-prompt/page": "app/image-prompt/page.js",
+  "/video-prompt/page": "app/video-prompt/page.js",
+  "/page": "app/page.js"
+}
