@@ -1,5 +1,6 @@
 import '../styles/globals.css'
 import type { Metadata } from 'next'
+import NavMenu from './components/NavMenu'
 
 export const metadata: Metadata = {
   title: 'PromptElevator - AI提示词专业提升工具',
@@ -14,7 +15,8 @@ export default function RootLayout({
   return (
     <html lang="zh-CN">
       <body className="min-h-screen bg-background">
-        <main className="container mx-auto px-4 py-8">
+        <NavMenu />
+        <main className="container mx-auto px-4 pt-24 pb-8">
           {children}
         </main>
         <footer className="bg-white border-t py-6">
